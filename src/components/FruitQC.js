@@ -5,6 +5,7 @@ import * as XLSX from "xlsx"; // for Excel export
 
 function FruitQC() {
   const [selectedFiles, setSelectedFiles] = useState([]);
+  // eslint-disable-next-line no-unused-vars
   const [previews, setPreviews] = useState([]);
   const [loading, setLoading] = useState(false);
   const [batchResults, setBatchResults] = useState([]);
